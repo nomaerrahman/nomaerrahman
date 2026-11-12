@@ -1,18 +1,87 @@
-# About Me:
-I am a Data Analyst and Full-Stack Developer with a strong interest in solving real-world problems through data, software, and practical projects. I hold a BSc in Computer Science from Brunel University and I am currently pursuing a Master’s degree in Data Science and Analytics.<br><br>I actively work on both personal and industry projects, focusing on building scalable solutions, analysing complex datasets, and applying statistical modelling techniques to generate meaningful insights. I particularly enjoy working with data-driven systems, automation, and analytical problem solving.<br><br>My technical interests include statistical data modelling, full-stack application development, and using analytics to design practical solutions for real-life challenges.<br>
+<h1 align="center">Hi, I'm Nom (Nomaer Naiem)</h1>
 
+<p align="center">
+  <b>Data Analyst&nbsp; | &nbsp;Data Engineer&nbsp; | &nbsp;Business Intelligence&nbsp; | &nbsp;Analytics Consulting</b><br/>
+  London, UK
+</p>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/nomaer-rahman) 
-
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Swift](https://img.shields.io/badge/swift-F54A2A?style=for-the-badge&logo=swift&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Gitpod](https://img.shields.io/badge/gitpod-f06611.svg?style=for-the-badge&logo=gitpod&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=nomaerrahman&theme=midnight-purple&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=nomaerrahman&theme=midnight-purple&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=nomaerrahman&theme=midnight-purple&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<p align="center">
+  <a href="https://portfolio-two-gray-53.vercel.app"><img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/nomaer-rahman"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:nomaernaiem@outlook.com"><img src="https://img.shields.io/badge/Email-1F3A5F?style=for-the-badge" alt="Email"/></a>
+  <a href="https://portfolio-two-gray-53.vercel.app/Nomaer_Naiem_CV.pdf"><img src="https://img.shields.io/badge/CV-PDF-2E74B5?style=for-the-badge" alt="CV"/></a>
+</p>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=nomaerrahman&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## About me
+
+I'm a data and analytics professional who combines hands-on data engineering with a consultative, business-first approach. I build automated SQL and Python pipelines and Power BI dashboards, and work with non-technical stakeholders to turn business questions into measurable KPIs and clear recommendations.
+
+- 💼 **Junior Data Engineer** (industrial placement) at **Carrot Soft**: automated ETL workflows and dashboards that cut reporting time by 35%
+- 🎓 **MSc Data Science and Analytics**, Brunel University of London (2025 – 2027)
+- 🎓 **BSc (Hons) Computer Science**, Brunel University London (2021 – 2023)
+- 🚀 **Co-founder of [HypeSpark](https://hypespark-three.vercel.app)**, a London digital transformation studio for UK small and mid-sized businesses
+- 🏥 Experience in regulated **NHS healthcare operations** at Boots UK, the context behind my NHS analytics projects
+
+## Featured projects
+
+| Project | What it shows | Stack |
+| --- | --- | --- |
+| [**Retail ELT Pipeline**](https://github.com/nomaerrahman/Retail-elt-pipeline) · [case study](https://portfolio-two-gray-53.vercel.app/projects/retail-elt-pipeline) | 541K messy transactions → tested star schema (42 dbt tests, CI on every push) → Power BI customer KPIs | Python, SQL, dbt, DuckDB, GitHub Actions, Power BI |
+| [**NHS GP Demand Forecasting**](https://github.com/nomaerrahman/Gp-demand-forecasting) · [case study](https://portfolio-two-gray-53.vercel.app/projects/gp-demand-forecasting) | Six-month forecasts for England's 7 NHS regions, 1.6% back-test error, Streamlit app | Python, statsmodels, Prophet, Streamlit |
+| [**Checkout Funnel Analysis & PRD**](https://github.com/nomaerrahman/Checkout-funnel-prd) · [case study](https://portfolio-two-gray-53.vercel.app/projects/checkout-funnel-prd) | GA4 funnel in BigQuery, a ~$61K opportunity, PRD, RICE roadmap and A/B test design | BigQuery SQL, Python, Looker Studio |
+| [**NHS Pharmacy Workflow Simulation**](https://github.com/nomaerrahman/Nhs-pharmacy-workflow) · [case study](https://portfolio-two-gray-53.vercel.app/projects/nhs-pharmacy-workflow) | Discrete-event simulation showing which workflow change cuts the longest patient waits by 59% | Python, SQL API, SimPy, Tableau |
+
+**Web apps and client sites:** [UK Take-Home Pay Calculator](https://uk-tax-calculator-peach.vercel.app) · [InsightDash](https://github.com/nomaerrahman/insight-dashboard) · [APEX Craftsmen & Studio](https://homeautoservices.vercel.app) · [Lumen & Grain](https://cafe-amber-ten.vercel.app) · [AURA Beauty Lounge](https://beautyparlour-five.vercel.app) · [APEX Grooming](https://barbershop-two-gules.vercel.app) · [NOVA Events](https://nova-events-orcin.vercel.app)
+
+➡️ **All projects with full write-ups: [portfolio-two-gray-53.vercel.app/projects](https://portfolio-two-gray-53.vercel.app/projects)**
+
+## Tech stack
+
+**Data analysis & BI**<br/>
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
+![Looker Studio](https://img.shields.io/badge/Looker%20Studio-4285F4?style=flat-square&logo=looker&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logoColor=white)
+
+**Statistics & machine learning**<br/>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![statsmodels](https://img.shields.io/badge/statsmodels-4B8BBE?style=flat-square)
+![Prophet](https://img.shields.io/badge/Prophet-0467DF?style=flat-square)
+![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
+
+**Data engineering**<br/>
+![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white)
+![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black)
+![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=flat-square&logo=googlebigquery&logoColor=white)
+![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+**Web & platforms**<br/>
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+
+**Business & delivery:** requirements gathering · user stories · process mapping · PRDs · RICE & MoSCoW · business cases · Agile/Scrum · UK GDPR
+
+## GitHub stats
+
+<p>
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=nomaerrahman&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&theme=transparent" alt="GitHub stats"/>
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nomaerrahman&layout=compact&hide_border=true&theme=transparent" alt="Top languages"/>
+</p>
+
+---
+
+<p align="center">Open to graduate data roles, research collaborations and client projects. The quickest way to reach me is <a href="mailto:nomaernaiem@outlook.com">email</a> or <a href="https://www.linkedin.com/in/nomaer-rahman">LinkedIn</a>.</p>
